@@ -194,6 +194,12 @@ var CURRENCIES = [{
         bech32Hrp: { prod: ['dgb', 'S'], testnet: [] },
         validator: BTCValidator
     }, {
+        name: 'BitVault',
+        symbol: 'bvt',
+        addressTypes: { prod: ['32', '6e'], testnet: ['7e', '8c'] },
+        bech32Hrp: { prod: ['bv'], testnet: ['bvt'] },
+        validator: BTCValidator
+    }, {
         name: 'Tether',
         symbol: 'usdt',
         addressTypes: { prod: ['00', '05', '65'], testnet: ['6f', 'c4', '65'] },
