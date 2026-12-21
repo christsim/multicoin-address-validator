@@ -339,6 +339,17 @@ describe('WAValidator.validate()', function () {
             valid('SiEgX2mSYJjVN9YGuC23uckE6BS1ZSHcGD', 'DGB', 'prod')
         });
 
+        it('should return true for correct BitVault addresses', function () {
+            valid('MPWioHtsPGp3qFm2FxBUfY9NS3xRGD84Gu', 'BVT');
+            valid('MPWioHtsPGp3qFm2FxBUfY9NS3xRGD84Gu', 'bitvault');
+            valid('mdPEtvjLCw24oJpM7dS6YmsfW7UuDgkke3', 'BVT');
+            valid('bv1q4dp6zu2dsjgg52dxpyj7u3mskkttwgpaexv8pd', 'BVT');
+            valid('bv1qazdywhd3ulm7aga7rvt2g7lvp4fapvh6xp2hes', 'bitvault');
+            valid('syCZdYYmLz2dzCMc7qVhX4qAGPY7JFQkSH', 'BVT', { networkType: 'testnet' });
+            valid('yhXLSBfyWLvMLJzwrDRf6Y3GPFDCZMyD22', 'BVT', { networkType: 'testnet' });
+            valid('bvt1q4dp6zu2dsjgg52dxpyj7u3mskkttwgpa0kdxua', 'BVT', { networkType: 'testnet' });
+        });
+
         it('should return true for correct Ethereum addresses', function () {
             valid('0xE37c0D48d68da5c5b14E5c1a9f1CFE802776D9FF', 'ethereum');
             valid('0xa00354276d2fC74ee91e37D085d35748613f4748', 'ethereum');
@@ -1272,6 +1283,15 @@ describe('WAValidator.validate()', function () {
 
         it('should return false for incorrect digibyte addresses', function () {
             commonTests('digibyte');
+        });
+
+        it('should return false for incorrect bitvault addresses', function () {
+            commonTests('bitvault');
+            invalid('1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2', 'BVT');
+            invalid('bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq', 'BVT');
+            invalid('bv1q4dp6zu2dsjgg52dxpyj7u3mskkttwgpaexv8pe', 'BVT');
+            invalid('syCZdYYmLz2dzCMc7qVhX4qAGPY7JFQkSH', 'BVT');
+            invalid('MPWioHtsPGp3qFm2FxBUfY9NS3xRGD84Gu', 'BVT', { networkType: 'testnet' });
         });
 
         it('should return false for incorrect eip55 addresses', function () {
