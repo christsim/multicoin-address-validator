@@ -56,6 +56,7 @@ npm install multicoin-address-validator
 * Bankex/bkx `'Bankex'` or `'bkx'`
 * Basic Attention Token/bat `'Basic Attention Token'` or `'bat'`
 * BeaverCoin/bvc `'BeaverCoin'` or `'bvc'`
+* BitVault/bvt `'BitVault'` or `'bvt'`
 * Berachain/bera `'Berachain'` or `'bera'`
 * Biconomy/bico `'Biconomy'` or `'bico'`
 * Binance/bnb `'Binance'` or `'bnb'`
