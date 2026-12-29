@@ -390,6 +390,10 @@ var CURRENCIES = [{
         symbol: 'nano',
         validator: NANOValidator,
     }, {
+        name: 'Nano',
+        symbol: 'xno',
+        validator: NANOValidator,
+    }, {
         name: 'RaiBlocks',
         symbol: 'xrb',
         validator: NANOValidator,
